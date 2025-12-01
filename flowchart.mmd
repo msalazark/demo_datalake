@@ -1,0 +1,8 @@
+flowchart LR
+    A[Fuentes simuladas<br>CSV en data_sources] --> B[Ingesta<br>ETL cada 1 min]
+    B --> C[Zona RAW<br>Snapshots con timestamp]
+    C --> D[Zona PROCESSED<br>Parquet limpio]
+    D --> E[Zona CURATED<br>Modelo LTV por campaña]
+    E --> F[Dashboard en vivo<br>Streamlit/Power BI]
+    F --> G[Análisis y toma de decisiones<br>Optimización de campañas]
+    style A fill:#f9f,stroke:#333,stroke-width:2px
